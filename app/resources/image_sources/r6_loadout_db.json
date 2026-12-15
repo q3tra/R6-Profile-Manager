@@ -1,0 +1,474 @@
+{
+ "source": "r6-loadout-db",
+ "repository": "https://github.com/Bmat9000/r6-loadout-db",
+ "commit": "a762b97164e27e23c16b665b56b8fb2e5bb926d8",
+ "checked_at": "2026-12-15",
+ "code_license": "MIT, déclarée dans README.md et package.json (pas de fichier LICENSE)",
+ "images_license": "aucune : visuels du jeu, propriété d'Ubisoft ; usage personnel seulement",
+ "weapons": {
+  "416-C Carbine": {
+   "id": "416_c_carbine",
+   "match": "identifiant recoupé par l'équipement de jager"
+  },
+  "417": {
+   "id": "417",
+   "match": "identifiant recoupé par l'équipement de lion, rauora, sens, twitch"
+  },
+  "552 Commando": {
+   "id": "552_commando",
+   "match": "identifiant recoupé par l'équipement de grim, iq"
+  },
+  "556xi": {
+   "id": "556xi",
+   "match": "identifiant recoupé par l'équipement de osa, thermite"
+  },
+  "6P41": {
+   "id": "6p41",
+   "match": "identifiant recoupé par l'équipement de finka, fuze"
+  },
+  "9mm C1": {
+   "id": "9mm_c1",
+   "match": "identifiant recoupé par l'équipement de frost"
+  },
+  "9x19VSN": {
+   "id": "9x19svn",
+   "match": "alias (le dépôt écrit « 9X19SVN » (inversion de lettres)) ; identifiant recoupé par l'équipement de azami, kapkan, tachanka"
+  },
+  "ACS12": {
+   "id": "acs12_pb",
+   "match": "identifiant recoupé par l'équipement de alibi, azami, maestro"
+  },
+  "AK-12": {
+   "id": "ak_12",
+   "match": "identifiant recoupé par l'équipement de ace, fuze"
+  },
+  "AK-74M": {
+   "id": "ak_74m",
+   "match": "identifiant recoupé par l'équipement de deimos, nomad"
+  },
+  "ALDA 5.56": {
+   "id": "alda_556",
+   "match": "identifiant recoupé par l'équipement de maestro"
+  },
+  "AR-15.50": {
+   "id": "ar_15_50",
+   "match": "identifiant recoupé par l'équipement de maverick, tubarao"
+  },
+  "AR33": {
+   "id": "ar33",
+   "match": "identifiant recoupé par l'équipement de flores, thatcher"
+  },
+  "ARX200": {
+   "id": "arx200",
+   "match": "identifiant recoupé par l'équipement de iana, nomad"
+  },
+  "AUG A2": {
+   "id": "aug_a2",
+   "match": "identifiant recoupé par l'équipement de iq, wamai"
+  },
+  "AUG A3": {
+   "id": "aug_a3",
+   "match": "identifiant recoupé par l'équipement de kaid"
+  },
+  "BOSG.12.2": {
+   "id": "bosg_12_2",
+   "match": "identifiant recoupé par l'équipement de dokkaebi, vigil"
+  },
+  "C7E": {
+   "id": "c7e",
+   "match": "identifiant recoupé par l'équipement de jackal"
+  },
+  "C8-SFW": {
+   "id": "c8_sfw",
+   "match": "identifiant recoupé par l'équipement de buck"
+  },
+  "CAMRS": {
+   "id": "camrs",
+   "match": "identifiant recoupé par l'équipement de brava, buck"
+  },
+  "CCE SHIELD MK2": {
+   "id": "cce_shield",
+   "match": "alias (le dépôt nomme « CCE Shield » le bouclier de Clash) ; identifiant recoupé par l'équipement de clash"
+  },
+  "Commando 9": {
+   "id": "commando_9",
+   "match": "identifiant recoupé par l'équipement de mozzie, sentry"
+  },
+  "CSRX 300": {
+   "id": "csrx_300",
+   "match": "identifiant recoupé par l'équipement de kali"
+  },
+  "DP27": {
+   "id": "dp27",
+   "match": "identifiant recoupé par l'équipement de tachanka"
+  },
+  "F2": {
+   "id": "f2",
+   "match": "identifiant recoupé par l'équipement de twitch"
+  },
+  "F90": {
+   "id": "f90",
+   "match": "identifiant recoupé par l'équipement de gridlock"
+  },
+  "FMG-9": {
+   "id": "fmg_9",
+   "match": "identifiant recoupé par l'équipement de denari, nokk, smoke"
+  },
+  "FO-12": {
+   "id": "fo_12",
+   "match": "identifiant recoupé par l'équipement de ela"
+  },
+  "G36C": {
+   "id": "g36c",
+   "match": "identifiant recoupé par l'équipement de ash, iana"
+  },
+  "G52-Tactical Shield": {
+   "id": "g52_tactical_shield",
+   "match": "identifiant recoupé par l'équipement de blitz"
+  },
+  "G8A1": {
+   "id": "g8a1",
+   "match": "identifiant recoupé par l'équipement de amaru, iq"
+  },
+  "ITA12L": {
+   "id": "ita12l",
+   "match": "identifiant recoupé par l'équipement de jackal, mira, solis"
+  },
+  "K1A": {
+   "id": "k1a",
+   "match": "identifiant recoupé par l'équipement de vigil"
+  },
+  "L85A2": {
+   "id": "l85a2",
+   "match": "identifiant recoupé par l'équipement de sledge, thatcher"
+  },
+  "LE ROC SHIELD": {
+   "id": "extendable_shield",
+   "match": "alias (le dépôt nomme « Extendable Shield » le bouclier de Montagne) ; identifiant recoupé par l'équipement de montagne"
+  },
+  "LMG-E": {
+   "id": "lmg_e",
+   "match": "identifiant recoupé par l'équipement de ram, zofia"
+  },
+  "M1014": {
+   "id": "m1014",
+   "match": "identifiant recoupé par l'équipement de ace, castle, pulse, thermite"
+  },
+  "M12": {
+   "id": "m12",
+   "match": "identifiant recoupé par l'équipement de caveira"
+  },
+  "M249": {
+   "id": "m249",
+   "match": "identifiant recoupé par l'équipement de capitao, rauora, striker"
+  },
+  "M249 SAW": {
+   "id": "m249_saw",
+   "match": "identifiant recoupé par l'équipement de gridlock"
+  },
+  "M4": {
+   "id": "m4",
+   "match": "identifiant recoupé par l'équipement de maverick, striker"
+  },
+  "M590A1": {
+   "id": "m590a1",
+   "match": "identifiant recoupé par l'équipement de deimos, mute, sledge, smoke, thatcher, warden"
+  },
+  "M762": {
+   "id": "m762",
+   "match": "identifiant recoupé par l'équipement de zofia"
+  },
+  "M870": {
+   "id": "m870",
+   "match": "identifiant recoupé par l'équipement de bandit, jager, sentry, thorn"
+  },
+  "Mk 14 EBR": {
+   "id": "mk_14_ebr",
+   "match": "identifiant recoupé par l'équipement de aruni, dokkaebi"
+  },
+  "Mk17 CQB": {
+   "id": "mk17_cqb",
+   "match": "identifiant recoupé par l'équipement de blackbeard"
+  },
+  "MP5": {
+   "id": "mp5",
+   "match": "identifiant recoupé par l'équipement de doc, melusi, rook"
+  },
+  "MP5K": {
+   "id": "mp5k",
+   "match": "identifiant recoupé par l'équipement de mute, wamai"
+  },
+  "MP5SD": {
+   "id": "mp5sd",
+   "match": "identifiant recoupé par l'équipement de echo"
+  },
+  "MP7": {
+   "id": "mp7",
+   "match": "identifiant recoupé par l'équipement de bandit, fenrir, zero"
+  },
+  "MPX": {
+   "id": "mpx",
+   "match": "identifiant recoupé par l'équipement de tubarao, valkyrie, warden"
+  },
+  "Mx4 Storm": {
+   "id": "mx4_storm",
+   "match": "identifiant recoupé par l'équipement de alibi"
+  },
+  "OTs-03": {
+   "id": "ots_03",
+   "match": "identifiant recoupé par l'équipement de glaz"
+  },
+  "P10 RONI": {
+   "id": "p10roni",
+   "match": "identifiant recoupé par l'équipement de aruni, mozzie"
+  },
+  "P90": {
+   "id": "p90",
+   "match": "identifiant recoupé par l'équipement de doc, rook, solis"
+  },
+  "PARA-308": {
+   "id": "para_308",
+   "match": "identifiant recoupé par l'équipement de brava, capitao"
+  },
+  "PCX-33": {
+   "id": "pcx_33",
+   "match": "identifiant recoupé par l'équipement de skopos"
+  },
+  "PDW9": {
+   "id": "pdw9",
+   "match": "identifiant recoupé par l'équipement de jackal, osa"
+  },
+  "PMR90A2": {
+   "id": "pmr90a2",
+   "match": "identifiant recoupé par l'équipement de thatcher"
+  },
+  "POF9": {
+   "id": "pof9",
+   "match": "identifiant recoupé par l'équipement de sens"
+  },
+  "R4-C": {
+   "id": "r4_c",
+   "match": "identifiant recoupé par l'équipement de ash, ram"
+  },
+  "SASG-12": {
+   "id": "sasg_12",
+   "match": "identifiant recoupé par l'équipement de fenrir, finka, kapkan"
+  },
+  "SC3000K": {
+   "id": "sc3000k",
+   "match": "identifiant recoupé par l'équipement de zero"
+  },
+  "Scorpion EVO 3 A1": {
+   "id": "scorpion_evo_3_a1",
+   "match": "identifiant recoupé par l'équipement de denari, ela"
+  },
+  "SG-CQB": {
+   "id": "sg_cqb",
+   "match": "identifiant recoupé par l'équipement de doc, grim, lion, rook, twitch"
+  },
+  "SIX12": {
+   "id": "six12",
+   "match": "identifiant recoupé par l'équipement de ying"
+  },
+  "SIX12 SD": {
+   "id": "six12_sd",
+   "match": "identifiant recoupé par l'équipement de lesion, nokk"
+  },
+  "SPAS-12": {
+   "id": "spas_12",
+   "match": "identifiant recoupé par l'équipement de oryx, valkyrie"
+  },
+  "SPAS-15": {
+   "id": "spas_15",
+   "match": "identifiant recoupé par l'équipement de caveira, thunderbird"
+  },
+  "Spear .308": {
+   "id": "spear_308",
+   "match": "identifiant recoupé par l'équipement de finka, thunderbird"
+  },
+  "SR-25": {
+   "id": "sr_25",
+   "match": "identifiant recoupé par l'équipement de blackbeard, flores, striker"
+  },
+  "Super 90": {
+   "id": "super_90",
+   "match": "identifiant recoupé par l'équipement de frost, melusi"
+  },
+  "SuperNova": {
+   "id": "supernova",
+   "match": "identifiant recoupé par l'équipement de amaru, echo, hibana"
+  },
+  "T-5 SMG": {
+   "id": "t_5_smg",
+   "match": "identifiant recoupé par l'équipement de lesion, oryx"
+  },
+  "T-95 LSW": {
+   "id": "t_95_lsw",
+   "match": "identifiant recoupé par l'équipement de ying"
+  },
+  "TCSG12": {
+   "id": "tcsg12",
+   "match": "identifiant recoupé par l'équipement de goyo, kaid, sentry"
+  },
+  "Type-89": {
+   "id": "type_89",
+   "match": "identifiant recoupé par l'équipement de hibana"
+  },
+  "UMP45": {
+   "id": "ump45",
+   "match": "identifiant recoupé par l'équipement de castle, pulse"
+  },
+  "UZK50Gi": {
+   "id": "uzk50gi",
+   "match": "identifiant recoupé par l'équipement de thorn"
+  },
+  "V308": {
+   "id": "v308",
+   "match": "identifiant recoupé par l'équipement de lion"
+  },
+  "Vector .45 ACP": {
+   "id": "vector_45_acp",
+   "match": "identifiant recoupé par l'équipement de goyo, mira"
+  },
+  ".44 MAG SEMI-AUTO": {
+   "id": "44_mag_semi_auto",
+   "match": "identifiant recoupé par l'équipement de kaid"
+  },
+  ".44 VENDETTA": {
+   "id": "44vendetta",
+   "match": "identifiant recoupé par l'équipement de deimos"
+  },
+  "1911 TACOPS": {
+   "id": "1911_tacops",
+   "match": "identifiant recoupé par l'équipement de maverick, thorn"
+  },
+  "5.7 USG": {
+   "id": "5_7_usg",
+   "match": "identifiant recoupé par l'équipement de ash, castle, fenrir, nokk, pulse, striker, thermite, zero"
+  },
+  "Bailiff 410": {
+   "id": "bailiff_410",
+   "match": "identifiant recoupé par l'équipement de doc, maestro, oryx"
+  },
+  "Bearing 9": {
+   "id": "bearing_9",
+   "match": "identifiant recoupé par l'équipement de thunderbird"
+  },
+  "C75 Auto": {
+   "id": "c75_auto",
+   "match": "identifiant recoupé par l'équipement de dokkaebi, kali, sentry, vigil"
+  },
+  "D-50": {
+   "id": "d_50",
+   "match": "identifiant recoupé par l'équipement de azami, valkyrie"
+  },
+  "Glaive-12": {
+   "id": "glaive_12",
+   "match": "identifiant recoupé par l'équipement de denari"
+  },
+  "Gonne-6": {
+   "id": "gonne_6",
+   "match": "identifiant recoupé par l'équipement de capitao"
+  },
+  "GSh-18": {
+   "id": "gsh_18",
+   "match": "identifiant recoupé par l'équipement de finka, flores, fuze, kapkan, rauora, tachanka"
+  },
+  "ITA12S": {
+   "id": "ita12s",
+   "match": "identifiant recoupé par l'équipement de mira, striker"
+  },
+  "Keratos .357": {
+   "id": "keratos_357",
+   "match": "identifiant recoupé par l'équipement de alibi"
+  },
+  "LFP586": {
+   "id": "lfp586",
+   "match": "identifiant recoupé par l'équipement de doc, lion, montagne, rook, twitch"
+  },
+  "Luison": {
+   "id": "luison",
+   "match": "identifiant recoupé par l'équipement de caveira"
+  },
+  "M45 MEUSOC": {
+   "id": "m45_meusoc",
+   "match": "identifiant recoupé par l'équipement de ash, thermite"
+  },
+  "Mk1 9mm": {
+   "id": "mk1_9mm",
+   "match": "identifiant recoupé par l'équipement de buck, frost, iana, ram"
+  },
+  "P-10C": {
+   "id": "p_10c",
+   "match": "identifiant recoupé par l'équipement de clash, warden"
+  },
+  "P12": {
+   "id": "p12",
+   "match": "identifiant recoupé par l'équipement de bandit, blitz, iq, jager, wamai"
+  },
+  "P226 Mk 25": {
+   "id": "p226_mk_25",
+   "match": "identifiant recoupé par l'équipement de denari, mute, sledge, smoke, thatcher, tubarao"
+  },
+  "P229": {
+   "id": "p229",
+   "match": "identifiant recoupé par l'équipement de echo, goyo, grim, hibana, skopos"
+  },
+  "P9": {
+   "id": "p9",
+   "match": "identifiant recoupé par l'équipement de ace, doc, lion, montagne, rook, twitch"
+  },
+  "PMM": {
+   "id": "pmm",
+   "match": "identifiant recoupé par l'équipement de finka, fuze, glaz, kapkan, osa, tachanka"
+  },
+  "PRB92": {
+   "id": "prb92",
+   "match": "identifiant recoupé par l'équipement de aruni, capitao, nomad"
+  },
+  "Q-929": {
+   "id": "q_929",
+   "match": "identifiant recoupé par l'équipement de lesion, ying"
+  },
+  "Reaper MK2": {
+   "id": "reaper_mk2",
+   "match": "identifiant recoupé par l'équipement de rauora, sledge"
+  },
+  "RG15": {
+   "id": "rg15",
+   "match": "identifiant recoupé par l'équipement de ela, melusi, zofia"
+  },
+  "SDP 9mm": {
+   "id": "sdp_9mm",
+   "match": "identifiant recoupé par l'équipement de mozzie, sens"
+  },
+  "SMG-11": {
+   "id": "smg_11",
+   "match": "identifiant recoupé par l'équipement de amaru, mute, smoke, solis"
+  },
+  "SMG-12": {
+   "id": "smg_12",
+   "match": "identifiant recoupé par l'équipement de dokkaebi, vigil, warden"
+  },
+  "SPSMG9": {
+   "id": "spsmg9",
+   "match": "identifiant recoupé par l'équipement de clash, kali"
+  },
+  "Super Shorty": {
+   "id": "supershorty",
+   "match": "identifiant recoupé par l'équipement de clash, gridlock, sentry"
+  },
+  "TACIT .45": {
+   "id": "tacit_45",
+   "match": "identifiant seul : aucun opérateur commun dans les deux équipements"
+  },
+  "USP40": {
+   "id": "usp40",
+   "match": "identifiant recoupé par l'équipement de brava, jackal, mira"
+  }
+ },
+ "missing": {
+  "MBZ-19": "absente de r6-loadout-db",
+  "XK23": "absente de r6-loadout-db"
+ }
+}

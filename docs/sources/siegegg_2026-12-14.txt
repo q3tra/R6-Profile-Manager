@@ -1,0 +1,87 @@
+# Source : SiegeGG (site communautaire) — source de recoupement
+# Index : https://siege.gg/operators  —  pages : https://siege.gg/operators/<slug>
+# Relevé le 2026-12-14, 78 opérateurs lus sur 78 (HTTP 200). Orthographe telle que publiée, fautes comprises.
+# Format : Opérateur | slug | Attaque/Défense | principales (;) | secondaires (;)
+# Remarques de relevé :
+#  - Sledge : la ligne d'équipement indique « L65A2 », le texte de la même page indique « L85A2 ».
+#  - Ram, Striker, Sentry : la page donne des listes d'options plutôt qu'un équipement fixe.
+#  - Solid Snake : répartition principale/secondaire déduite, non indiquée sur la page.
+#  - Noor, Skopós, Tubarão, Denari : équipement décrit dans le texte de l'article.
+Sledge | sledge | Attaque | L65A2 Assault Rifle; M590A1 Shotgun | P226 MK 25 Handgun
+Thatcher | thatcher | Attaque | AR33 Assault Rifle; L85A2 Assault Rifle; M590A1 Shotgun | P226 MK 25 Handgun
+Ash | ash | Attaque | G36C Assault Rifle; R4-C Assault Rifle | M45 MEUSOC Handgun; 5.7 USG Handgun
+Thermite | thermite | Attaque | M114 Shotgun; 556XI Assault Rifle | M45 MEUSOC Handgun; 5.7 USG Handgun
+Twitch | twitch | Attaque | F2 Assault Rifle; 417 Marksman Rifle; SG-CQB Shotgun | P9 Handgun; LFP586 Handgun
+Montagne | montagne | Attaque | LE ROC Shield | P9 Handgun; LFP586 Handgun
+Glaz | glaz | Attaque | OTs-03 Marksman Rifle | PMM Handgun; GONNE-6 Hand Cannon; Bearing 9 Machine Pistol
+Fuze | fuze | Attaque | AK-12 Assault Rifle; 6P41 Light Machine Gun; Ballistic Shield | PMM Handgun; GSH-18 Handgun
+Blitz | blitz | Attaque | G52-Tactical Shield | P12 Handgun
+IQ | iq | Attaque | AUG A2 Assault Rifle; 552 Commando Assault Rifle; G8A1 Light Machine Gun | P12 Handgun
+Buck | buck | Attaque | C8-SFW Assault Rifle; CAMRS Marksman Rifle | Mk1 9mm Handgun; Gonne-6
+Blackbeard | blackbeard | Attaque | MK17 C1B Assault Rifle; SR-25 Marksman Rifle | D-50 Handgun
+Capitão | capitao | Attaque | PARA-308 Assault Rifle; M249 Light Machine Gun | PRB92 Handgun; GONNE-6 Hand Cannon
+Hibana | hibana | Attaque | TYPE-89 Assault Rifle; SUPERNOVA Shotgun | P229 Handgun; Bearing 9 Machine Gun
+Jackal | jackal | Attaque | C7E Assault Rifle; PDW9 Submachine Gun; ITA12L Shotgun | USP40 Handgun; ITA12S Shotgun
+Ying | ying | Attaque | T-95 LSW Light Machine Gun; SIX12 Shotgun | Q-929 Handgun
+Zofia | zofia | Attaque | LMG-E Light Machine Gun; M762 Assault Rifle | RG15 Handgun
+Dokkaebi | dokkaebi | Attaque | Mk 14 EBR Marksman Rifle; BOSG. 12.2 Shotgun | SMG-12 Machine Pistol; GONNE-6 Hand Cannon; Gonne-6
+Lion | lion | Attaque | V308 Assault Rifle; 417 Marksman Rifle; SG-CQB Shotgun | LFP586 Handgun; GONNE-6 Hand Cannon
+Finka | finka | Attaque | Spear .308 Assault Rifle; 6P41 Light Machine Gun; SASG-12 Shotgun | PMM Handgun; GONNE-6 Hand Cannon
+Maverick | maverick | Attaque | M4 Assault Rifle; AR-15.50 Assault Rifle | 1911 TACOPS Handgun
+Nomad | nomad | Attaque | AK-74M Assault Rifle; ARX200 Assault Rifle | PRB92 Handgun; .44 MAG Semi-Auto Handgun
+Gridlock | gridlock | Attaque | F90 Assault Rifle; M249 SAW Light Machine Gun | Super Shorty Shotgun; SDP 9MM Handgun; GONNE-6 Hand Cannon
+Nøkk | nokk | Attaque | FMG-9 Submachine Gun; SIX12 SD Shotgun | 5.7 USG Handgun; D-50 Handgun
+Amaru | amaru | Attaque | G8A1 Light Machine Gun; Supernova Shotgun | SMG-11 Machine Pistol; GONNE-6 Hand Cannon
+Kali | kali | Attaque | CSRX 300 Marksman Rifle | C75 Auto Machine Pistol; SPSMG9 Machine Pistol; P226 MK 25 Handgun
+Iana | iana | Attaque | ARX 200 Assault Rifle; G36-C Assault Rifle | MK1 9mm Handgun
+Ace | ace | Attaque | AK-12 Assault Rifle; M1014 Shotgun | P9 Handgun
+Zero | zero | Attaque | SC3000K Assault Rifle; MP7 Submachine Gun | 5.7 USG Handgun; GONNE-6 Hand Cannon
+Flores | flores | Attaque | AR33 Assault Rifle; SR-25 Marksman Rifle | GSH-18 Handgun
+Osa | osa | Attaque | 556XI Assault Rifle; PDW9 Submachine Gun | PMM Handgun
+Sens | sens | Attaque | POF-9 Assault Rifle; 417 Marksman Rifle | SDP 9mm Handgun; GONNE-6 Hand Cannon
+Grim | grim | Attaque | 522 Comando Assault Rifle; SG-CQB Shotgun | P229 Handgun; Bailiff 410
+Brava | brava | Attaque | PARA-308 Assault Rifle; CAMRS Marskman Rifle | Super Shorty Shotgun; USP40 Handgun
+Ram | ram | Attaque | R4C Assault Riffle; LMG-E Light Machine Gun | ITA 12S Shotgun; MK1 9mm
+Deimos | deimos | Attaque | AK-74M Assault Rifle; M590A1 Shotgun | Vendetta .44
+Striker | striker | Attaque | M4 Assault Rifle; M249 Light Machine Gun | 5.7 USG Handgun; ITA 12S Shotgun
+Rauora | rauora | Attaque | 417 Marksman Rifle; M2K9 Light Machine Gun | Reaper MK2; GSH-18
+Solid Snake | solid-snake | Attaque | F2 Assault Rifle; PMR90A2 Marksman Rifle | TACIT .45 Handgun
+Smoke | smoke | Défense | FMG-9 Submachine Gun; M590A1 Shotgun | SMG-11 Machine Pistol; P226 Mk 25 Handgun
+Mute | mute | Défense | MP5K Submachine Gun; M590A1 Shotgun | P226 MK 25 Handgun; SMG-11 Machine Pistol
+Castle | castle | Défense | UMP45 Submachine Gun; M1014 Shotgun | 5.7 USG Handgun; Super Shorty Shotgun; M45 MEUSOC
+Pulse | pulse | Défense | M1014 Shotgun; UMP45 Submachine Gun | M45 MEUSOC Handgun; 5.7 USG Handgun
+Doc | doc | Défense | SG-CQB Shotgun; MP5 Submachine Gun; P-90 Submachine Gun | P9 Handgun; LFP586 Handgun; Bailiff 410 Handgun
+Rook | rook | Défense | P90 Submachine Gun; MP5 Submachine Gun; SG-CQB Shotgun | LFP586 Handgun; P9 Handgun
+Kapkan | kapkan | Défense | 9x19VSN Submachine Gun; SASG-12 Shotgun | PMM Handgun; GSH-18
+Tachanka | tachanka | Défense | DP27 Light Machine Gun; 9x19VSN Submachine Gun | GSh-18 Handgun; PMM Handgun; Bearing 9 Machine Pistol
+Jäger | jager | Défense | 416-C Carabine; M870 Shotgun | P12 Handgun
+Bandit | bandit | Défense | MP7 Submachine Gun; M870 Shotgun | P12 Handgun
+Frost | frost | Défense | Super 90 Shotgun; 9mm C1 Submachine Gun | Mk19mm Handgun; ITA12S Shotgun
+Valkyrie | valkyrie | Défense | MPX Submachine Gun; SPAS-12 Shotgun | D-50 Handgun
+Caveira | caveira | Défense | M12 Submachine Gun; SPAS-15 Shotgun | Luison Handgun
+Echo | echo | Défense | MP5SD Submachine Gun; SuperNova Shotgun | Bearing 9 Machine Pistol; P229 Handgun
+Mira | mira | Défense | Vector .45 ACP Submachine Gun; ITA12L Shotgun | USP40 Handgun; ITA12S Shotgun
+Lesion | lesion | Défense | SIX12 SD Shotgun; T-5 SMG Submachine Gun | Q-929 Handgun
+Ela | ela | Défense | Scorpion Evo 3 A1 Submachine Gun; FO-12 Shotgun | RG15 Handgun
+Vigil | vigil | Défense | K1A. Submachine Gun; BOSG. 12.2. Shotgun | C75 Auto Machine Pistol; SMG-12 Machine Pistol
+Maestro | maestro | Défense | ALDA 5.56 Light Machine Gun; ACS12 Shotgun | KERATOS .357 Handgun; Bailiff 410 Handgun
+Alibi | alibi | Défense | Mx4 Storm Submachine Gun; ACS12 Shotgun | Keratos .357 Handgun; Bailiff 410 Handgun
+Clash | clash | Défense | CCE Shield | P-10C Handgun; SPSMG9 Machine Pistol; Super Shorty Shotgun
+Kaid | kaid | Défense | AUG A3 Submachine Gun; TCSG12 Shotgun | .44 MAG Semi-Auto Handgun; LFP586 Handgun
+Mozzie | mozzie | Défense | Commando 9 Assault Rifle; P10 Roni Submachine Gun | SDP 9mm Handgun
+Warden | warden | Défense | M590A1 Shotgun; MPX Submachine Gun | P-10C Handgun; SMG-12 Machine Pistol
+Goyo | goyo | Défense | Vector .45 ACP Submachine Gun; TCSG12 Shotgun | P229 RC Handgun
+Wamai | wamai | Défense | AUG A2 Assault Rifle; MP5K Submachine Gun | D-40 Handgun; P12 Handgun
+Oryx | oryx | Défense | T-5 SMG Submachine Gun; SPAS-12 Shotgun | Bailiff 410 Handgun; USP40 Handgun
+Melusi | melusi | Défense | MP5 Submachine Gun; Super 90 Shotgun | RG15 Handgun
+Aruni | aruni | Défense | P10 Roni Submachine Gun; Mk 14 EBR Marksman Rifle | PRB92 Handgun
+Thunderbird | thunderbird | Défense | SPEAR .308 Assault Rifle; SPAS-15 Shotgun | Bearing 9 Machine Pistol; Q-929 Handgun
+Thorn | thorn | Défense | UZK50GI Submachine Gun; M870 Shotgun | 1911 Tacops Handgun; C75 Auto Machine Pistol
+Azami | azami | Défense | 9X19VSN Submachine Gun; ACS12 Shotgun | D-50 Handgun
+Solis | solis | Défense | P-90 Submachine Gun; ITA 12L Shotgun | SMG-11 Machine Pistol
+Fenrir | fenrir | Défense | MP7 Submachine Gun; SASG-12 Shotgun | Bailiff 410 Shotgun; 5.7 USG Handgun
+Tubarão | tubarao | Défense | MPX Submachine Gun; AR-15.50 Assault Rifle | P226 MK 25 Hand Gun
+Sentry | sentry | Défense | Commando 9; M870 | C75 Auto; Super Shorty
+Skopós | skopos | Défense | PCX-33 | P229
+Denari | denari | Défense | Scorpion Evo 3 A1 Submachine Gun; FMG-9 Submachine Gun | Glaive-12 Shotgun; P226 MK 25 Handgun
+Noor | noor | Défense | ALDA 5.56; Commando 9 | Bailiff 410; TACOPS 1911

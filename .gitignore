@@ -1,0 +1,19 @@
+# Installateurs et captures : publiés dans les « Releases » GitHub, pas dans le code
+release/
+build/
+dist/
+*.exe
+*.sha256
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Données locales (jamais dans le dépôt : elles vivent dans %LOCALAPPDATA%\R6ProfileManager)
+data/
+*.db
+*.db-wal
+*.db-shm

@@ -1,0 +1,5 @@
+# Bornes de compatibilité. Pour une installation reproductible (builds), utiliser requirements.lock :
+#   pip install --require-hashes -r requirements.lock
+# PySide6-Essentials suffit (QtCore, QtGui, QtWidgets et les décodeurs PNG/JPEG/WebP) : le paquet
+# « PySide6 » complet ajouterait WebEngine, PDF, multimédia… que l'application n'utilise pas.
+PySide6-Essentials>=6.7,<7

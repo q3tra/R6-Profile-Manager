@@ -1,0 +1,3 @@
+# Outils de construction de l'exécutable (V0.5). Pas nécessaires pour lancer l'application depuis le code.
+# Versions exactes et empreintes : requirements-build.lock (pip install --require-hashes -r requirements-build.lock)
+pyinstaller>=6.10,<7

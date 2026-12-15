@@ -1,0 +1,9290 @@
+{
+ "format": "r6pm-catalog",
+ "schema_version": 2,
+ "catalog_version": "2026.12.15",
+ "generated_at": "2026-12-15",
+ "description": "Opérateurs et armes de Rainbow Six Siege X relevés sur le site officiel d'Ubisoft et recoupés avec SiegeGG. Accessoires par opérateur et arme : R6Data (une seule source, à vérifier). Gadgets non inclus.",
+ "sources": [
+  {
+   "id": "ubisoft",
+   "name": "Ubisoft — site officiel",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators",
+   "role": "référence",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "siegegg",
+   "name": "SiegeGG",
+   "url": "https://siege.gg/operators",
+   "role": "recoupement",
+   "retrieved_at": "2026-12-14"
+  },
+  {
+   "id": "r6data",
+   "name": "R6Data",
+   "role": "accessoires",
+   "url": "https://github.com/danielwerg/r6data/tree/b9f028576b9d02a262fdf324f2fd46e28ee5f64e",
+   "retrieved_at": "2026-12-15"
+  }
+ ],
+ "weapons": [
+  {
+   "name": "416-C Carbine",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "417",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "552 Commando",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "556xi",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "6P41",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "9mm C1",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "9x19VSN",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "ACS12",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "AK-12",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "AK-74M",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "ALDA 5.56",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "AR-15.50",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "AR33",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "ARX200",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "AUG A2",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "AUG A3",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "BOSG.12.2",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "C7E",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "C8-SFW",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "CAMRS",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "CCE SHIELD MK2",
+   "slot": "Principale",
+   "status": "to_verify"
+  },
+  {
+   "name": "Commando 9",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "CSRX 300",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "DP27",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "F2",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "F90",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "FMG-9",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "FO-12",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "G36C",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "G52-Tactical Shield",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "G8A1",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "ITA12L",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "K1A",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "L85A2",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "LE ROC SHIELD",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "LMG-E",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "M1014",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "M12",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "M249",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "M249 SAW",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "M4",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "M590A1",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "M762",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "M870",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "MBZ-19",
+   "slot": "Principale",
+   "status": "to_verify"
+  },
+  {
+   "name": "Mk 14 EBR",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "Mk17 CQB",
+   "slot": "Principale",
+   "status": "to_verify"
+  },
+  {
+   "name": "MP5",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "MP5K",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "MP5SD",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "MP7",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "MPX",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "Mx4 Storm",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "OTs-03",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "P10 RONI",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "P90",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "PARA-308",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "PCX-33",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "PDW9",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "PMR90A2",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "POF9",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "R4-C",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SASG-12",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SC3000K",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "Scorpion EVO 3 A1",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SG-CQB",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SIX12",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SIX12 SD",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SPAS-12",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SPAS-15",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "Spear .308",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SR-25",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "Super 90",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "SuperNova",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "T-5 SMG",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "T-95 LSW",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "TCSG12",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "Type-89",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "UMP45",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "UZK50Gi",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "V308",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "Vector .45 ACP",
+   "slot": "Principale",
+   "status": "verified"
+  },
+  {
+   "name": "XK23",
+   "slot": "Principale",
+   "status": "to_verify"
+  },
+  {
+   "name": ".44 MAG SEMI-AUTO",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": ".44 VENDETTA",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "1911 TACOPS",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "5.7 USG",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Bailiff 410",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Bearing 9",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "C75 Auto",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "D-50",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Glaive-12",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Gonne-6",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "GSh-18",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "ITA12S",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Keratos .357",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "LFP586",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Luison",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "M45 MEUSOC",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Mk1 9mm",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "P-10C",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "P12",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "P226 Mk 25",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "P229",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "P9",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "PMM",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "PRB92",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Q-929",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Reaper MK2",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "RG15",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "SDP 9mm",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "SMG-11",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "SMG-12",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "SPSMG9",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "Super Shorty",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "TACIT .45",
+   "slot": "Secondaire",
+   "status": "verified"
+  },
+  {
+   "name": "USP40",
+   "slot": "Secondaire",
+   "status": "verified"
+  }
+ ],
+ "operators": [
+  {
+   "name": "Sledge",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/sledge"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/sledge"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/sledge/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "L85A2",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M590A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P226 Mk 25",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Reaper MK2",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Thatcher",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/thatcher"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/thatcher"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/thatcher/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AR33",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "L85A2",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M590A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMR90A2",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "P226 Mk 25",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Ash",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ash"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/ash"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/ash/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "G36C",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "R4-C",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "5.7 USG",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M45 MEUSOC",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Thermite",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/thermite"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/thermite"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/thermite/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "556xi",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M1014",
+     "slot": "Principale",
+     "status": "to_verify",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "5.7 USG",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M45 MEUSOC",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12S",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Twitch",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/twitch"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/twitch"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/twitch/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "F2",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "417",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SG-CQB",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "LFP586",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Montagne",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/montagne"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/montagne"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/montagne/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "LE ROC SHIELD",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "LFP586",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Glaz",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/glaz"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/glaz"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/glaz/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "OTs-03",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Reflex A",
+       "Reflex B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMM",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Gonne-6",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Bearing 9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Fuze",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/fuze"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/fuze"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/fuze/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AK-12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "6P41",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMM",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "GSh-18",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Blitz",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/blitz"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/blitz"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/blitz/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "G52-Tactical Shield",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P12",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "IQ",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/iq"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/iq"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/iq/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AUG A2",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "552 Commando",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "G8A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P12",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Buck",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/buck"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/buck"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/buck/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "C8-SFW",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "CAMRS",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Mk1 9mm",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Blackbeard",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/blackbeard"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/blackbeard"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/blackbeard/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Mk17 CQB",
+     "slot": "Principale",
+     "status": "to_verify",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SR-25",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Capitão",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/capitao"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/capitao"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/capitao/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "M249",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PARA-308",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMR90A2",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "Gonne-6",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PRB92",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Hibana",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/hibana"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/hibana"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/hibana/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "SuperNova",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Type-89",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMR90A2",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "Bearing 9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P229",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Jackal",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/jackal"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/jackal"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/jackal/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "C7E",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PDW9",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12L",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "USP40",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12S",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Ying",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ying"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/ying"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/ying/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "T-95 LSW",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SIX12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Q-929",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Reaper MK2",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Zofia",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/zofia"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/zofia"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/zofia/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "LMG-E",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M762",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "RG15",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Dokkaebi",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/dokkaebi"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/dokkaebi"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/dokkaebi/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "BOSG.12.2",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Mk 14 EBR",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "XK23",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "C75 Auto",
+     "slot": "Secondaire",
+     "status": "to_verify",
+     "attachments": {
+      "barrel": [
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Gonne-6",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SMG-12",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Lion",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/lion"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/lion"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/lion/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "417",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SG-CQB",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "V308",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "LFP586",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P9",
+     "slot": "Secondaire",
+     "status": "to_verify",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Finka",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/finka"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/finka"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/finka/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "6P41",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SASG-12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Spear .308",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "GSh-18",
+     "slot": "Secondaire",
+     "status": "to_verify",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMM",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Maverick",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/maverick"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/maverick"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/maverick/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AR-15.50",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M4",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "1911 TACOPS",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "C75 Auto",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    },
+    {
+     "name": "Reaper MK2",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Nomad",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/nomad"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/nomad"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/nomad/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AK-74M",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ARX200",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PRB92",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": ".44 MAG SEMI-AUTO",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Gridlock",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/gridlock"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/gridlock"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/gridlock/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "F90",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M249 SAW",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Super Shorty",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SDP 9mm",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Nøkk",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/nokk"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/nokk"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/nokk/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "FMG-9",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SIX12 SD",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMR90A2",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "5.7 USG",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "D-50",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Amaru",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/amaru"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/amaru"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/amaru/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "G8A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SuperNova",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Gonne-6",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SMG-11",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12S",
+     "slot": "Secondaire",
+     "status": "to_verify",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Kali",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/kali"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/kali"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/kali/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "CSRX 300",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SPSMG9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "C75 Auto",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P226 Mk 25",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Iana",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/iana"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/iana"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/iana/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "ARX200",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "G36C",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Gonne-6",
+     "slot": "Secondaire",
+     "status": "to_verify",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Mk1 9mm",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Ace",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ace"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/ace"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/ace/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AK-12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M1014",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Zero",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/zero"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/zero"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/zero/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MP7",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SC3000K",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "5.7 USG",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Gonne-6",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Flores",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/flores"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/flores"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/flores/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AR33",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SR-25",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "T-95 LSW",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "GSh-18",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Osa",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/osa"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/osa"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/osa/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "556xi",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PDW9",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMM",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Sens",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/sens"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/sens"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/sens/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "417",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "POF9",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "XK23",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "SDP 9mm",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Grim",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/grim"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/grim"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/grim/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "552 Commando",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SG-CQB",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Bailiff 410",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P229",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Brava",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/brava"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/brava"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/brava/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "PARA-308",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "CAMRS",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C",
+       "Telescopic A",
+       "Telescopic B"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "USP40",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Super Shorty",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Ram",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ram"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/ram"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/ram/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "LMG-E",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "R4-C",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Mk1 9mm",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Deimos",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/deimos"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/deimos"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/deimos/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AK-74M",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M590A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": ".44 VENDETTA",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Striker",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/striker"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/striker"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "M4",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "M249",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "SR-25",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "5.7 USG",
+     "slot": "Secondaire",
+     "status": "verified"
+    },
+    {
+     "name": "ITA12S",
+     "slot": "Secondaire",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Rauora",
+   "side": "Attaque",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/rauora"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/rauora"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "417",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "M249",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "XK23",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "Reaper MK2",
+     "slot": "Secondaire",
+     "status": "verified"
+    },
+    {
+     "name": "GSh-18",
+     "slot": "Secondaire",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Solid Snake",
+   "side": "Attaque",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/solid-snake"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/solid-snake"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "F2",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "PMR90A2",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "TACIT .45",
+     "slot": "Secondaire",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Smoke",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/smoke"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/smoke"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/smoke/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "M590A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "FMG-9",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P226 Mk 25",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SMG-11",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Mute",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/mute"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/mute"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/mute/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MP5K",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M590A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P226 Mk 25",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SMG-11",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Castle",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/castle"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/castle"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/castle/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "UMP45",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M1014",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "5.7 USG",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Super Shorty",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M45 MEUSOC",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Pulse",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/pulse"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/pulse"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/pulse/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "UMP45",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M1014",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "5.7 USG",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M45 MEUSOC",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Reaper MK2",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Doc",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/doc"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/doc"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/doc/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MP5",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P90",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SG-CQB",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "LFP586",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Bailiff 410",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Rook",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/rook"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/rook"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/rook/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MP5",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P90",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SG-CQB",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Reaper MK2",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    },
+    {
+     "name": "P9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "LFP586",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Kapkan",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/kapkan"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/kapkan"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/kapkan/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "9x19VSN",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SASG-12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMM",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "GSh-18",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Tachanka",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/tachanka"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/tachanka"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/tachanka/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "DP27",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Reflex D"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "9x19VSN",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PMM",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "GSh-18",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Bearing 9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Jäger",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/jager"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/jager"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/jager/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "M870",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "416-C Carbine",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "MBZ-19",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "P12",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P-10C",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Bandit",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/bandit"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/bandit"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/bandit/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MP7",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M870",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P12",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Keratos .357",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Frost",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/frost"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/frost"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/frost/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Super 90",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "9mm C1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Mk1 9mm",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12S",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Valkyrie",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/valkyrie"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/valkyrie"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/valkyrie/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MPX",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SPAS-12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "D-50",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Caveira",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/caveira"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/caveira"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/caveira/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "M12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SPAS-15",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Luison",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Echo",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/echo"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/echo"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/echo/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MP5SD",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SuperNova",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Bearing 9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P229",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Mira",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/mira"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/mira"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/mira/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Vector .45 ACP",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12L",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "USP40",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12S",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Lesion",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/lesion"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/lesion"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/lesion/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "SIX12 SD",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "T-5 SMG",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Q-929",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Ela",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ela"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/ela"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/ela/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Scorpion EVO 3 A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "FO-12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "RG15",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Vigil",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/vigil"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/vigil"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/vigil/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "K1A",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "BOSG.12.2",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "C75 Auto",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SMG-12",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Maestro",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/maestro"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/maestro"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/maestro/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "ALDA 5.56",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ACS12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Keratos .357",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Bailiff 410",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Alibi",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/alibi"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/alibi"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/alibi/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Mx4 Storm",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ACS12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Keratos .357",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Bailiff 410",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Clash",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/clash"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/clash"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/clash/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "CCE SHIELD MK2",
+     "slot": "Principale",
+     "status": "to_verify",
+     "attachments": {},
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P-10C",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SPSMG9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Super Shorty",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Kaid",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/kaid"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/kaid"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/kaid/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AUG A3",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "TCSG12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": ".44 MAG SEMI-AUTO",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "LFP586",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Mozzie",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/mozzie"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/mozzie"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/mozzie/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Commando 9",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P10 RONI",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SDP 9mm",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Super Shorty",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Warden",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/warden"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/warden"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/warden/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "M590A1",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "MPX",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "MBZ-19",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "P-10C",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SMG-12",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Goyo",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/goyo"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/goyo"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/goyo/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Vector .45 ACP",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "TCSG12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P229",
+     "slot": "Secondaire",
+     "status": "to_verify",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Wamai",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/wamai"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/wamai"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/wamai/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "AUG A2",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "MP5K",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Super Shorty",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    },
+    {
+     "name": "P12",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Keratos .357",
+     "slot": "Secondaire",
+     "status": "to_verify",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Oryx",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/oryx"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/oryx"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/oryx/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "SPAS-12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "T-5 SMG",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Bailiff 410",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Reaper MK2",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    },
+    {
+     "name": "USP40",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Melusi",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/melusi"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/melusi"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/melusi/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MP5",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Super 90",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12S",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    },
+    {
+     "name": "RG15",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Aruni",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/aruni"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/aruni"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/aruni/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "P10 RONI",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Mk 14 EBR",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "PRB92",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Thunderbird",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/thunderbird"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/thunderbird"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/thunderbird/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "SPAS-15",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Spear .308",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "MBZ-19",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "Bearing 9",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "Q-929",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ITA12S",
+     "slot": "Secondaire",
+     "status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Thorn",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/thorn"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/thorn"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/thorn/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "UZK50Gi",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "M870",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "1911 TACOPS",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "C75 Auto",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Azami",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/azami"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/azami"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/azami/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "9x19VSN",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "ACS12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "D-50",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Solis",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/solis"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/solis"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/solis/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "ITA12L",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P90",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SMG-11",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Fenrir",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/fenrir"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/fenrir"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/fenrir/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MP7",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "SASG-12",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "5.7 USG",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Tubarão",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/tubarao"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/tubarao"
+    },
+    {
+     "name": "R6Data (accessoires)",
+     "url": "https://github.com/danielwerg/r6data/blob/b9f028576b9d02a262fdf324f2fd46e28ee5f64e/src/operators/tubarao/index.ts",
+     "role": "accessoires",
+     "retrieved_at": "2026-12-15"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "MPX",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C"
+      ],
+      "barrel": [
+       "Flash Hider",
+       "Compensator",
+       "Muzzle Brake",
+       "Suppressor",
+       "Extended Barrel"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "AR-15.50",
+     "slot": "Principale",
+     "status": "verified",
+     "attachments": {
+      "optic": [
+       "Holo A",
+       "Holo B",
+       "Holo C",
+       "Holo D",
+       "Red Dot A",
+       "Red Dot B",
+       "Red Dot C",
+       "Reflex A",
+       "Reflex B",
+       "Reflex C",
+       "Magnified A",
+       "Magnified B",
+       "Magnified C"
+      ],
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "grip": [
+       "Vertical Grip",
+       "Angled Grip",
+       "Horizontal Grip"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    },
+    {
+     "name": "P226 Mk 25",
+     "slot": "Secondaire",
+     "status": "verified",
+     "attachments": {
+      "barrel": [
+       "Muzzle Brake",
+       "Suppressor"
+      ],
+      "underbarrel": [
+       "Laser"
+      ]
+     },
+     "attachments_status": "to_verify"
+    }
+   ]
+  },
+  {
+   "name": "Sentry",
+   "side": "Défense",
+   "status": "to_verify",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/sentry"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/sentry"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Commando 9",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "M870",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "TCSG12",
+     "slot": "Principale",
+     "status": "to_verify"
+    },
+    {
+     "name": "C75 Auto",
+     "slot": "Secondaire",
+     "status": "verified"
+    },
+    {
+     "name": "Super Shorty",
+     "slot": "Secondaire",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Skopós",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/skopos"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/skopos"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "PCX-33",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "P229",
+     "slot": "Secondaire",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Denari",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/denari"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/denari"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Scorpion EVO 3 A1",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "FMG-9",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "Glaive-12",
+     "slot": "Secondaire",
+     "status": "verified"
+    },
+    {
+     "name": "P226 Mk 25",
+     "slot": "Secondaire",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "name": "Noor",
+   "side": "Défense",
+   "status": "verified",
+   "verified_at": "2026-12-14",
+   "sources": [
+    {
+     "name": "Ubisoft — site officiel",
+     "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/noor"
+    },
+    {
+     "name": "SiegeGG",
+     "url": "https://siege.gg/operators/noor"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Commando 9",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "ALDA 5.56",
+     "slot": "Principale",
+     "status": "verified"
+    },
+    {
+     "name": "1911 TACOPS",
+     "slot": "Secondaire",
+     "status": "verified"
+    },
+    {
+     "name": "Bailiff 410",
+     "slot": "Secondaire",
+     "status": "verified"
+    }
+   ]
+  }
+ ],
+ "integrity": {
+  "algorithm": "sha256",
+  "content": "60bec0b6ce3c3c6bab020071f90925005c2fa3eba364ce1f8c4ecbc31d20e140"
+ }
+}

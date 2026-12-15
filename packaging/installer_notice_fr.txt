@@ -1,0 +1,23 @@
+﻿R6 Profile Manager — avant l'installation
+
+Ce que fait ce programme
+- Il gère localement tes presets : opérateurs, armes, accessoires, notes, étiquettes et images.
+- C'est un outil non officiel, sans lien avec l'éditeur du jeu.
+- Il fonctionne hors ligne : aucune télémétrie, rien n'est vérifié au démarrage.
+- Deux fonctions utilisent Internet, et seulement quand tu les lances. « Rechercher une mise à jour » (page Paramètres) lit la dernière version publiée sur github.com/q3tra/R6-Profile-Manager et, si tu acceptes, télécharge et vérifie son installateur. « Compléter les images manquantes » (page Catalogue) télécharge depuis cdn.jsdelivr.net des icônes d'opérateurs (projet communautaire r6operators, MIT) des visuels d'armes (dépôt r6-loadout-db) et des icônes d'accessoires (R6Data). Ce sont des visuels du jeu, propriété d'Ubisoft, gardés sur ton PC pour ton usage personnel. Aucune donnée personnelle n'est envoyée.
+- Il n'interagit ni avec le jeu ni avec d'autres logiciels, et n'envoie aucune entrée clavier ou souris.
+
+Où vont les fichiers
+- Le programme est installé pour ton compte seulement, sans droits administrateur, dans %LOCALAPPDATA%\Programs\R6 Profile Manager.
+- Tes données sont créées au premier lancement dans %LOCALAPPDATA%\R6ProfileManager : base, sauvegardes, images et journal.
+- Désinstaller le programme ou installer une nouvelle version ne supprime jamais tes données.
+
+Licences des composants inclus
+- Qt et PySide6 : LGPL v3. Leurs bibliothèques sont des fichiers séparés et remplaçables du dossier _internal. Code source : https://code.qt.io/
+- Python : licence PSF.
+- SQLite : domaine public.
+Les textes complets sont dans le dossier « licenses » du programme installé, avec THIRD_PARTY_LICENSES.md.
+
+Signature
+- Cet installateur n'est pas signé numériquement : Windows SmartScreen peut afficher un avertissement.
+- Compare l'empreinte SHA-256 du fichier avec celle publiée à côté de l'installateur avant de continuer.

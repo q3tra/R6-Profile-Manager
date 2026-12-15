@@ -1,0 +1,83 @@
+# Source : site officiel Ubisoft (éditeur du jeu) — source de référence
+# Index : https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators
+# Pages : https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/<slug>
+# Relevé le 2026-12-14, 78 opérateurs lus sur 78 (HTTP 200). Orthographe des armes telle que publiée.
+# Format : Opérateur | slug | Attaque/Défense | principales (;) | secondaires (;)
+Sledge | sledge | Attaque | L85A2; M590A1 | P226 Mk 25; Reaper MK2
+Thatcher | thatcher | Attaque | AR33; L85A2; M590A1; PMR90A2 | P226 Mk 25
+Ash | ash | Attaque | G36C; R4-C | 5.7 USG; M45 MEUSOC
+Thermite | thermite | Attaque | 556xi; M1014 | 5.7 USG; M45 MEUSOC; ITA12S
+Twitch | twitch | Attaque | F2; 417; SG-CQB | P9; LFP586
+Montagne | montagne | Attaque | LE ROC SHIELD | P9; LFP586
+Glaz | glaz | Attaque | OTs-03 | PMM; Gonne-6; Bearing 9
+Fuze | fuze | Attaque | AK-12; 6P41 | PMM; GSh-18
+Blitz | blitz | Attaque | G52-Tactical Shield | P12
+IQ | iq | Attaque | AUG A2; 552 Commando; G8A1 | P12
+Buck | buck | Attaque | C8-SFW; CAMRS | Mk1 9mm
+Blackbeard | blackbeard | Attaque | Mk17 CQB; SR-25 |
+Capitão | capitao | Attaque | M249; PARA-308; PMR90A2 | Gonne-6; PRB92
+Hibana | hibana | Attaque | SuperNova; Type-89; PMR90A2 | Bearing 9; P229
+Jackal | jackal | Attaque | C7E; PDW9; ITA12L | USP40; ITA12S
+Ying | ying | Attaque | T-95 LSW; SIX12 | Q-929; Reaper MK2
+Zofia | zofia | Attaque | LMG-E; M762 | RG15
+Dokkaebi | dokkaebi | Attaque | BOSG.12.2; Mk 14 EBR; XK23 | C75 Auto; Gonne-6; SMG-12
+Lion | lion | Attaque | 417; SG-CQB; V308 | LFP586; P9
+Finka | finka | Attaque | 6P41; SASG-12; Spear .308 | GSh-18; PMM
+Maverick | maverick | Attaque | AR-15.50; M4 | 1911 TACOPS; C75 Auto; Reaper MK2
+Nomad | nomad | Attaque | AK-74M; ARX200 | PRB92; .44 MAG SEMI-AUTO
+Gridlock | gridlock | Attaque | F90; M249 SAW | Super Shorty; SDP 9mm
+Nøkk | nokk | Attaque | FMG-9; SIX12 SD; PMR90A2 | 5.7 USG; D-50
+Amaru | amaru | Attaque | G8A1; SuperNova | Gonne-6; SMG-11; ITA12S
+Kali | kali | Attaque | CSRX 300 | SPSMG9; C75 Auto; P226 Mk 25
+Iana | iana | Attaque | ARX200; G36C | Gonne-6; Mk1 9mm
+Ace | ace | Attaque | AK-12; M1014 | P9
+Zero | zero | Attaque | MP7; SC3000K | 5.7 USG; Gonne-6
+Flores | flores | Attaque | AR33; SR-25; T-95 LSW | GSh-18
+Osa | osa | Attaque | 556xi; PDW9 | PMM
+Sens | sens | Attaque | 417; POF9; XK23 | SDP 9mm
+Grim | grim | Attaque | 552 Commando; SG-CQB | Bailiff 410; P229
+Brava | brava | Attaque | PARA-308; CAMRS | USP40; Super Shorty
+Ram | ram | Attaque | LMG-E; R4-C | Mk1 9mm
+Deimos | deimos | Attaque | AK-74M; M590A1 | .44 VENDETTA
+Striker | striker | Attaque | M4; M249; SR-25 | 5.7 USG; ITA12S
+Rauora | rauora | Attaque | 417; M249; XK23 | Reaper MK2; GSh-18
+Solid Snake | solid-snake | Attaque | F2; PMR90A2 | TACIT .45
+Smoke | smoke | Défense | M590A1; FMG-9 | P226 Mk 25; SMG-11
+Mute | mute | Défense | MP5K; M590A1 | P226 Mk 25; SMG-11
+Castle | castle | Défense | UMP45; M1014 | 5.7 USG; Super Shorty; M45 MEUSOC
+Pulse | pulse | Défense | UMP45; M1014 | 5.7 USG; M45 MEUSOC; Reaper MK2
+Doc | doc | Défense | MP5; P90; SG-CQB | P9; LFP586; Bailiff 410
+Rook | rook | Défense | MP5; P90; SG-CQB | Reaper MK2; P9; LFP586
+Kapkan | kapkan | Défense | 9x19VSN; SASG-12 | PMM; GSh-18
+Tachanka | tachanka | Défense | DP27; 9x19VSN | PMM; GSh-18; Bearing 9
+Jäger | jager | Défense | M870; 416-C Carbine; MBZ-19 | P12; P-10C
+Bandit | bandit | Défense | MP7; M870 | P12; Keratos .357
+Frost | frost | Défense | Super 90; 9mm C1 | Mk1 9mm; ITA12S
+Valkyrie | valkyrie | Défense | MPX; SPAS-12 | D-50
+Caveira | caveira | Défense | M12; SPAS-15 | Luison
+Echo | echo | Défense | MP5SD; SuperNova | Bearing 9; P229
+Mira | mira | Défense | Vector .45 ACP; ITA12L | USP40; ITA12S
+Lesion | lesion | Défense | SIX12 SD; T-5 SMG | Q-929
+Ela | ela | Défense | Scorpion EVO 3 A1; FO-12 | RG15
+Vigil | vigil | Défense | K1A; BOSG.12.2 | C75 Auto; SMG-12
+Maestro | maestro | Défense | ALDA 5.56; ACS12 | Keratos .357; Bailiff 410
+Alibi | alibi | Défense | Mx4 Storm; ACS12 | Keratos .357; Bailiff 410
+Clash | clash | Défense | CCE SHIELD MK2 | P-10C; SPSMG9; Super Shorty
+Kaid | kaid | Défense | AUG A3; TCSG12 | .44 MAG SEMI-AUTO; LFP586
+Mozzie | mozzie | Défense | Commando 9; P10 RONI | SDP 9mm; Super Shorty
+Warden | warden | Défense | M590A1; MPX; MBZ-19 | P-10C; SMG-12
+Goyo | goyo | Défense | Vector .45 ACP; TCSG12 | P229
+Wamai | wamai | Défense | AUG A2; MP5K | Super Shorty; P12; Keratos .357
+Oryx | oryx | Défense | SPAS-12; T-5 SMG | Bailiff 410; Reaper MK2; USP40
+Melusi | melusi | Défense | MP5; Super 90 | ITA12S; RG15
+Aruni | aruni | Défense | P10 RONI; Mk 14 EBR | PRB92
+Thunderbird | thunderbird | Défense | SPAS-15; Spear .308; MBZ-19 | Bearing 9; Q-929; ITA12S
+Thorn | thorn | Défense | UZK50Gi; M870 | 1911 TACOPS; C75 Auto
+Azami | azami | Défense | 9X19SVN; ACS12 | D-50
+Solis | solis | Défense | ITA12L; P90 | SMG-11
+Fenrir | fenrir | Défense | MP7; SASG-12 | 5.7 USG
+Tubarão | tubarao | Défense | MPX; AR-15.50 | P226 Mk 25
+Sentry | sentry | Défense | Commando 9; M870; TCSG12 | C75 Auto; Super Shorty
+Skopós | skopos | Défense | PCX-33 | P229
+Denari | denari | Défense | Scorpion EVO 3 A1; FMG-9 | Glaive-12; P226 Mk 25
+Noor | noor | Défense | Commando 9; ALDA 5.56 | 1911 TACOPS; Bailiff 410
